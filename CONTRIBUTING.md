@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve this adapter. The goal is a small, well-tested, zero-dependency Node.js client for the Weixin iLink protocol that Grok Bot and Cursor can run as a local MCP stdio server.
+Thanks for helping improve this adapter. The goal is a small, well-tested, zero-dependency Node.js client for WeChat ClawBot — using the official Weixin iLink protocol — that Grok Bot and Cursor can run as a local MCP stdio server.
 
 ## Setup
 

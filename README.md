@@ -1,8 +1,8 @@
 # weixin-grokbot-adapter
 
-Standalone **WeChat iLink (ClawBot)** adapter for [Grok Bot](https://grok.com) and [Cursor](https://cursor.com). It exposes a **local MCP stdio** server and a CLI so you can log in, receive messages, send text or media, and show a typing indicator — **without installing OpenClaw**.
+Standalone **WeChat ClawBot** adapter for [Grok Bot](https://grok.com) and [Cursor](https://cursor.com). It exposes a **local MCP stdio** server and a CLI so you can log in, receive messages, send text or media, and show a typing indicator — **without installing OpenClaw**.
 
-This is an independent client for the Weixin iLink HTTPS JSON API. The protocol matches [Tencent/openclaw-weixin](https://github.com/Tencent/openclaw-weixin) `3.0.0-beta-1` (MIT). The official npm package `@tencent-weixin/openclaw-weixin-cli` only installs an OpenClaw plugin and **must not** be used as a dependency or installer here.
+This is an independent client for the official Weixin **iLink** HTTPS JSON API (the protocol behind WeChat ClawBot). The protocol matches [Tencent/openclaw-weixin](https://github.com/Tencent/openclaw-weixin) `3.0.0-beta-1` (MIT). The official npm package `@tencent-weixin/openclaw-weixin-cli` only installs an OpenClaw plugin and **must not** be used as a dependency or installer here.
 
 **Requirements:** Node.js 20 or newer. A WeChat client with the official **ClawBot** plugin enabled, used to scan the bind QR code.
 

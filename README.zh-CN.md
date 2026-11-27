@@ -1,10 +1,10 @@
 # weixin-grokbot-adapter
 
-把腾讯微信 **ClawBot / iLink** 协议接到 **Grok Bot** 或 **Cursor** 的独立适配器：本地 **MCP stdio** 服务 + 命令行。用于登录、收消息、发文本或图片/视频/文件、发送输入状态。
+把微信 **ClawBot** 接到 **Grok Bot** 或 **Cursor** 的独立适配器：本地 **MCP stdio** 服务 + 命令行。用于登录、收消息、发文本或图片/视频/文件、发送输入状态。
 
 **不安装、不依赖 OpenClaw。** 也不使用官方安装器 `npx @tencent-weixin/openclaw-weixin-cli install`（该包只会往 OpenClaw 里装插件）。
 
-协议对齐 [Tencent/openclaw-weixin](https://github.com/Tencent/openclaw-weixin) `3.0.0-beta-1`（MIT）。运行时零 npm 依赖。需要 Node.js 20+，并在微信中开启官方 **ClawBot** 插件后扫码绑定。
+底层协议为微信官方 **iLink** HTTPS JSON API，对齐 [Tencent/openclaw-weixin](https://github.com/Tencent/openclaw-weixin) `3.0.0-beta-1`（MIT）。运行时零 npm 依赖。需要 Node.js 20+，并在微信中开启官方 **ClawBot** 插件后扫码绑定。
 
 如需在终端里直接打印可扫的二维码，可另装可选包：`npm install qrcode-terminal`。
 

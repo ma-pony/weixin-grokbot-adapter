@@ -12,8 +12,8 @@ import { clearCredentials, publicStatus } from "./store.js";
 function usage() {
   const cliPath = join(dirname(fileURLToPath(import.meta.url)), "cli.js");
   return `weixin-grokbot-adapter ${ADAPTER_VERSION}
-Standalone WeChat iLink (ClawBot) adapter for Grok Bot / Cursor as a local MCP stdio server.
-Does not depend on or install OpenClaw. Protocol follows Tencent/openclaw-weixin ${CHANNEL_VERSION}.
+Standalone WeChat ClawBot adapter for Grok Bot / Cursor as a local MCP stdio server.
+Does not depend on or install OpenClaw. Uses the official iLink protocol (Tencent/openclaw-weixin ${CHANNEL_VERSION}).
 
 Usage:
   weixin-grokbot status                         Show whether local credentials exist (no QR code)
