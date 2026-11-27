@@ -7,6 +7,14 @@
   "engines": {
     "node": ">=20"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ma-pony/weixin-grokbot-adapter.git"
+  },
+  "homepage": "https://github.com/ma-pony/weixin-grokbot-adapter",
+  "bugs": {
+    "url": "https://github.com/ma-pony/weixin-grokbot-adapter/issues"
+  },
   "bin": {
     "weixin-grokbot": "./src/cli.js"
   },
