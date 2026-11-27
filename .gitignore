@@ -1,0 +1,32 @@
+# Dependencies and packaging
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tgz
+
+# Local credentials, session state, inbound media, and logs
+.env
+.env.*
+!.env.example
+credentials.json
+context-tokens.json
+state.json
+*.log
+logs/
+.weixin-grokbot-adapter/
+media/inbound/
+*.tmp
+*.swp
+
+# Editor and OS
+.DS_Store
+.idea/
+.vscode/
+*.code-workspace
+
+# Test / coverage leftovers
+coverage/
+.nyc_output/

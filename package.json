@@ -1,0 +1,45 @@
+{
+  "name": "weixin-grokbot-adapter",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Standalone WeChat iLink (ClawBot) adapter for Grok Bot and Cursor. Provides a zero-dependency MCP stdio server and CLI. Does not require or install OpenClaw.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "weixin-grokbot": "./src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md"
+  ],
+  "scripts": {
+    "start": "node src/cli.js mcp",
+    "status": "node src/cli.js status",
+    "login": "node src/cli.js login",
+    "forward": "node src/cli.js forward",
+    "test": "node --test --test-reporter=spec test/*.test.js"
+  },
+  "keywords": [
+    "weixin",
+    "wechat",
+    "ilink",
+    "clawbot",
+    "mcp",
+    "grok",
+    "cursor",
+    "stdio"
+  ],
+  "optionalDependencies": {},
+  "publishConfig": {
+    "access": "public"
+  }
+}
